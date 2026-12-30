@@ -1,80 +1,106 @@
-<svg width="100%" height="auto" viewBox="0 0 1200 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="330" viewBox="0 0 1200 330" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Maahi Chaurasiya — Data Science, AI/ML and Software Engineering">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0a0d14"/>
-      <stop offset="50%" stop-color="#140a26"/>
-      <stop offset="100%" stop-color="#0a0d14"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070A12"/>
+      <stop offset="52%" stop-color="#0E0B20"/>
+      <stop offset="100%" stop-color="#070E1A"/>
     </linearGradient>
-    <linearGradient id="top_border" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#7928ca" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#a855f7" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#00d2ff" stop-opacity="0"/>
+    <linearGradient id="topAccent" x1="60" y1="0" x2="1140" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#8B5CF6" stop-opacity="1"/>
+      <stop offset="65%" stop-color="#22D3EE" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
     </linearGradient>
-    <filter id="glow1" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="80" result="blur"/>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="480" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DCE7FF"/>
+    </linearGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="70"/>
     </filter>
+    <pattern id="dots" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.14"/>
+    </pattern>
+    <clipPath id="frameClip">
+      <rect width="1200" height="330" rx="18"/>
+    </clipPath>
   </defs>
 
-  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
-  
-  <!-- Glowing Orbs -->
-  <circle cx="150" cy="100" r="180" fill="#7928ca" opacity="0.35" filter="url(#glow1)"/>
-  <circle cx="1050" cy="150" r="160" fill="#00d2ff" opacity="0.25" filter="url(#glow1)"/>
-  <circle cx="650" cy="180" r="140" fill="#a855f7" opacity="0.20" filter="url(#glow1)"/>
+  <g clip-path="url(#frameClip)">
+    <!-- Base gradient -->
+    <rect width="1200" height="330" fill="url(#bg)"/>
 
-  <!-- Border -->
-  <rect x="1.5" y="1.5" width="1197" height="337" rx="16.5" stroke="#7928ca" stroke-opacity="0.4" stroke-width="1.5"/>
-  <rect x="40" y="2" width="1120" height="2" fill="url(#top_border)"/>
+    <!-- Subtle right-side dot texture (never crosses typography on the left) -->
+    <rect x="760" y="0" width="440" height="330" fill="url(#dots)"/>
 
-  <!-- Pre-title -->
-  <text x="65" y="52" fill="#a855f7" font-family="Consolas, monospace" font-size="15" font-weight="600" letter-spacing="1">// PORTFOLIO.SYSTEM  •  MAAHI CHAURASIYA</text>
+    <!-- Ambient glow orbs -->
+    <circle cx="140" cy="70" r="190" fill="#7C3AED" opacity="0.28" filter="url(#softGlow)"/>
+    <circle cx="1070" cy="110" r="170" fill="#06B6D4" opacity="0.22" filter="url(#softGlow)"/>
+    <circle cx="620" cy="290" r="150" fill="#3B82F6" opacity="0.14" filter="url(#softGlow)"/>
 
-  <!-- Title -->
-  <text x="65" y="112" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-0.5">Maahi Chaurasiya</text>
+    <!-- Subtle geometric node motif on right -->
+    <g opacity="0.32" stroke="#64748B" stroke-width="1">
+      <line x1="940" y1="74" x2="1030" y2="118"/>
+      <line x1="1030" y1="118" x2="1115" y2="82"/>
+      <line x1="1030" y1="118" x2="1065" y2="188"/>
+      <line x1="940" y1="74" x2="965" y2="162"/>
+      <line x1="965" y1="162" x2="1065" y2="188"/>
+      <circle cx="940" cy="74" r="4.5" fill="#A78BFA" stroke="none"/>
+      <circle cx="1030" cy="118" r="5.5" fill="#22D3EE" stroke="none"/>
+      <circle cx="1115" cy="82" r="4" fill="#34D399" stroke="none"/>
+      <circle cx="1065" cy="188" r="4.5" fill="#60A5FA" stroke="none"/>
+      <circle cx="965" cy="162" r="3.5" fill="#C084FC" stroke="none"/>
+    </g>
 
-  <!-- Subtitle -->
-  <text x="67" y="156" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400">Pre-Final Year CS @ PSIT  |  Generative AI &amp; Agentic Systems  |  ML &amp; Backend Engineer</text>
+    <!-- Top highlight accent line -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#topAccent)"/>
 
-  <!-- Badge 1: GenAI -->
-  <g transform="translate(67, 180)">
-    <rect width="145" height="32" rx="10" fill="#121622" stroke="#a855f7" stroke-width="1"/>
-    <circle cx="14" cy="16" r="4" fill="#a855f7"/>
-    <text x="26" y="21" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">GenAI &amp; RAG</text>
+    <!-- Eyebrow label -->
+    <text x="64" y="58" fill="#A78BFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="1.6">MAAHI CHAURASIYA  //  B.TECH CSE '28 @ PSIT KANPUR</text>
+
+    <!-- Main Name -->
+    <text x="64" y="124" fill="url(#nameGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1">Maahi Chaurasiya</text>
+
+    <!-- Subtitle -->
+    <text x="66" y="162" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400">Data Science &amp; Analytics  ·  AI/ML &amp; GenAI Systems  ·  Backend Software Engineering</text>
+
+    <!-- Unclipped Skill Pills (generous height & centered baseline) -->
+    <g transform="translate(64, 188)">
+      <!-- Pill 1 -->
+      <rect x="0" y="0" width="146" height="34" rx="17" fill="#13192B" stroke="#8B5CF6" stroke-opacity="0.7" stroke-width="1"/>
+      <circle cx="17" cy="17" r="4" fill="#A78BFA"/>
+      <text x="30" y="21.5" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">GenAI &amp; RAG</text>
+
+      <!-- Pill 2 -->
+      <rect x="158" y="0" width="184" height="34" rx="17" fill="#13192B" stroke="#22D3EE" stroke-opacity="0.7" stroke-width="1"/>
+      <circle cx="175" cy="17" r="4" fill="#22D3EE"/>
+      <text x="188" y="21.5" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">Data Science &amp; ML</text>
+
+      <!-- Pill 3 -->
+      <rect x="354" y="0" width="198" height="34" rx="17" fill="#13192B" stroke="#34D399" stroke-opacity="0.7" stroke-width="1"/>
+      <circle cx="371" cy="17" r="4" fill="#34D399"/>
+      <text x="384" y="21.5" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">FastAPI &amp; Backends</text>
+
+      <!-- Pill 4 -->
+      <rect x="564" y="0" width="236" height="34" rx="17" fill="#13192B" stroke="#FBBF24" stroke-opacity="0.7" stroke-width="1"/>
+      <circle cx="581" cy="17" r="4" fill="#FBBF24"/>
+      <text x="594" y="21.5" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">Top 5% Global HackerRank</text>
+
+      <!-- Pill 5 -->
+      <rect x="812" y="0" width="220" height="34" rx="17" fill="#13192B" stroke="#F472B6" stroke-opacity="0.7" stroke-width="1"/>
+      <circle cx="829" cy="17" r="4" fill="#F472B6"/>
+      <text x="842" y="21.5" fill="#F1F5F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">Flipkart GRiD · Round 3</text>
+    </g>
+
+    <!-- Bottom Status Bar -->
+    <g transform="translate(64, 250)">
+      <rect x="0" y="0" width="1072" height="48" rx="12" fill="#0D1322" fill-opacity="0.92" stroke="#334155" stroke-width="1"/>
+      <circle cx="24" cy="24" r="5" fill="#22C55E"/>
+      <text x="40" y="29" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600">OPEN FOR INTERNSHIPS  —  Data Analytics  ·  Data Science  ·  AI/ML  ·  Software Engineering</text>
+      <text x="1048" y="29" text-anchor="end" fill="#A78BFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="600">CGPA 8.5 / 10.0  ·  MAY 2028</text>
+    </g>
   </g>
 
-  <!-- Badge 2: FastAPI -->
-  <g transform="translate(224, 180)">
-    <rect width="210" height="32" rx="10" fill="#121622" stroke="#38bdf8" stroke-width="1"/>
-    <circle cx="14" cy="16" r="4" fill="#38bdf8"/>
-    <text x="26" y="21" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">FastAPI &amp; Microservices</text>
-  </g>
-
-  <!-- Badge 3: Vision -->
-  <g transform="translate(446, 180)">
-    <rect width="185" height="32" rx="10" fill="#121622" stroke="#34d399" stroke-width="1"/>
-    <circle cx="14" cy="16" r="4" fill="#34d399"/>
-    <text x="26" y="21" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">Vision &amp; Grad-CAM</text>
-  </g>
-
-  <!-- Badge 4: Analytics -->
-  <g transform="translate(643, 180)">
-    <rect width="180" height="32" rx="10" fill="#121622" stroke="#fbbf24" stroke-width="1"/>
-    <circle cx="14" cy="16" r="4" fill="#fbbf24"/>
-    <text x="26" y="21" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">Predictive Analytics</text>
-  </g>
-
-  <!-- Badge 5: Hackathons -->
-  <g transform="translate(835, 180)">
-    <rect width="200" height="32" rx="10" fill="#121622" stroke="#f472b6" stroke-width="1"/>
-    <circle cx="14" cy="16" r="4" fill="#f472b6"/>
-    <text x="26" y="21" fill="#f1f5f9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">Flipkart GRiD (Round 3)</text>
-  </g>
-
-  <!-- Bottom Status Pill -->
-  <g transform="translate(67, 246)">
-    <rect width="1066" height="50" rx="12" fill="#0d1321" stroke="#7928ca" stroke-opacity="0.5" stroke-width="1"/>
-    <circle cx="26" cy="25" r="5" fill="#22c55e"/>
-    <text x="44" y="30" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600">OPEN FOR INTERNSHIPS: Software Engineering (SWE), Machine Learning &amp; Generative AI</text>
-    <text x="830" y="30" fill="#c084fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600">B.Tech CSE  |  CGPA: 8.5 / 10.0</text>
-  </g>
+  <!-- Outer border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="328.5" rx="17.25" stroke="#4C1D95" stroke-opacity="0.45" stroke-width="1.5"/>
 </svg>
