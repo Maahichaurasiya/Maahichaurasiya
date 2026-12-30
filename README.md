@@ -66,7 +66,7 @@ B.Tech CSE undergraduate at **PSIT Kanpur** (`2028` · **CGPA 8.5/10**) building
 </table>
 
 <p align="center">
-  <sub>Also built: <a href="https://github.com/Maahichaurasiya/road-disruption-intelligence"><b>Road Disruption Intelligence</b></a> (TF-IDF ML &amp; NLP Specialist · Team Project) &nbsp;·&nbsp; <a href="https://github.com/Maahichaurasiya/House-Price-Predictor"><b>House Price Predictor</b></a> (Ames Housing Regression &amp; EDA)</sub>
+  <sub>Also built: <a href="https://github.com/Maahichaurasiya/House-Price-Predictor"><b>House Price Predictor</b></a> — End-to-End Ames Housing Regression &amp; EDA</sub>
 </p>
 
 ---
